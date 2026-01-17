@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &3421513511809943348
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1138889354090188459, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
+      propertyPath: m_LocalScale.x
+      value: -1.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1138889354090188459, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 1138889354090188459, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1138889354090188459, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1138889354090188459, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1138889354090188459, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1138889354090188459, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1138889354090188459, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1138889354090188459, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1138889354090188459, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1138889354090188459, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1138889354090188459, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2516768965101480215, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
+      propertyPath: _side
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2516768965101480215, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
+      propertyPath: _rotateSpeed
+      value: 550000
+      objectReference: {fileID: 0}
+    - target: {fileID: 4862477731279102745, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
+      propertyPath: m_Name
+      value: Flipper Left
+      objectReference: {fileID: 0}
+    - target: {fileID: 7361633990927895356, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
+      propertyPath: m_ConnectedAnchor.x
+      value: -1.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 7361633990927895356, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
+      propertyPath: m_Motor.m_MotorSpeed
+      value: 1000
+      objectReference: {fileID: 0}
+    - target: {fileID: 7361633990927895356, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
+      propertyPath: m_AngleLimits.m_UpperAngle
+      value: -90
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 82dd3d07cf82347c4a5e7f678afc27f2, type: 3}
